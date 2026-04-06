@@ -32,13 +32,14 @@
             btnGet = new Button();
             txtInfo = new RichTextBox();
             txtOut = new RichTextBox();
+            txtQueue = new RichTextBox();
             SuspendLayout();
             // 
             // btnRefill
             // 
             btnRefill.Location = new Point(12, 12);
             btnRefill.Name = "btnRefill";
-            btnRefill.Size = new Size(255, 29);
+            btnRefill.Size = new Size(279, 29);
             btnRefill.TabIndex = 0;
             btnRefill.Text = "Перезаполнить";
             btnRefill.UseVisualStyleBackColor = true;
@@ -46,7 +47,7 @@
             // 
             // btnGet
             // 
-            btnGet.Location = new Point(179, 138);
+            btnGet.Location = new Point(203, 200);
             btnGet.Name = "btnGet";
             btnGet.Size = new Size(88, 114);
             btnGet.TabIndex = 1;
@@ -60,23 +61,34 @@
             txtInfo.Location = new Point(12, 47);
             txtInfo.Name = "txtInfo";
             txtInfo.ReadOnly = true;
-            txtInfo.Size = new Size(255, 52);
+            txtInfo.Size = new Size(255, 46);
             txtInfo.TabIndex = 2;
             txtInfo.Text = "";
             // 
             // txtOut
             // 
-            txtOut.Location = new Point(12, 138);
+            txtOut.Location = new Point(12, 200);
             txtOut.Name = "txtOut";
-            txtOut.Size = new Size(161, 114);
+            txtOut.Size = new Size(185, 114);
             txtOut.TabIndex = 3;
             txtOut.Text = "";
+            // 
+            // txtQueue
+            // 
+            txtQueue.DetectUrls = false;
+            txtQueue.Location = new Point(12, 99);
+            txtQueue.Name = "txtQueue";
+            txtQueue.ReadOnly = true;
+            txtQueue.Size = new Size(279, 95);
+            txtQueue.TabIndex = 4;
+            txtQueue.Text = "";
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(424, 409);
+            ClientSize = new Size(311, 325);
+            Controls.Add(txtQueue);
             Controls.Add(txtOut);
             Controls.Add(txtInfo);
             Controls.Add(btnGet);
@@ -93,5 +105,6 @@
         private Button btnGet;
         private RichTextBox txtInfo;
         private RichTextBox txtOut;
+        private RichTextBox txtQueue;
     }
 }

@@ -17,7 +17,7 @@ namespace lab4
         }
     }
 
-    public enum FruitType { яблоко, виноград, апельчин, томат }
+    public enum FruitType { яблоко, виноград, апельсин, томат }
     public class Juice: Drinks
     {
         public FruitType fruit = FruitType.яблоко;
@@ -25,7 +25,7 @@ namespace lab4
 
         public override string GetInfo()
         {
-            var str= "Я сок";
+            var str= "Сок";
             str += base.GetInfo();
             str += String.Format("\nФрукт: {0}", this.fruit);
             str += String.Format("\nналичие мякоти: {0}", this.pulp ? "есть" : "нет");
@@ -53,7 +53,7 @@ namespace lab4
         public int bubbles = 0;
         public override string GetInfo()
         {
-            var str = "Я газировка";
+            var str = "Газировка";
             str += base.GetInfo();
             str += String.Format("\nТип: {0}", this.type);
             str += String.Format("\nКоличетсво пузырьков: {0}", this.bubbles);
@@ -80,7 +80,7 @@ namespace lab4
         public AlcoholType type = AlcoholType.пиво;
         public override string GetInfo()
         {
-            var str = "Я алкоголь";
+            var str = "Алкоголь";
             str += base.GetInfo();
             str += String.Format("\nКрепкость: {0}", this.fortress);
             str += String.Format("\nТип: {0}", this.type);

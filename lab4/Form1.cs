@@ -7,6 +7,7 @@ namespace lab4
         {
             InitializeComponent();
             ShowInfo();
+            ShowQueue();
         }
 
         private void btnRefill_Click(object sender, EventArgs e)
@@ -29,6 +30,7 @@ namespace lab4
                 }
             }
             ShowInfo();
+            ShowQueue();
 
         }
 
@@ -40,7 +42,7 @@ namespace lab4
 
             foreach (var drink in this.drinksList)
             {
-                if (drink is Juice) // читается почти как чистый инглиш, "если fruit есть Мандарин"
+                if (drink is Juice)
                 {
                     juiceCount += 1;
                 }
@@ -72,11 +74,30 @@ namespace lab4
             txtOut.Text = drink.GetInfo();
 
             ShowInfo();
+            ShowQueue();
         }
 
         private void Form1_Load(object sender, EventArgs e)
         {
 
         }
+
+        private void ShowQueue()
+        {
+            txtQueue.Text = "";
+            if (this.drinksList.Count == 0)
+            {
+                txtQueue.Text = "Очередь пустая";
+                return;
+            }
+
+            for (int i = 0; i < this.drinksList.Count; i++)
+            {
+                txtQueue.Text += (i + 1) + ". " +this.drinksList[i].GetInfo()+ "\n";
+            }
+
+            
+        }
     }
+
 }
